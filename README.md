@@ -9,7 +9,6 @@ Founder **PT FahmyID Digital Group**. Saya membangun sistem yang dipakai untuk m
 | Proyek | Fungsi | Teknologi |
 | :-- | :-- | :-- |
 | [**Arker**](https://github.com/fahmyid/arker-ap-repliz-worker) | Panel web untuk mengatur worker konten, dari antrean dan render video sampai jadwal posting | Python, FastAPI, React |
-| [**WhatsApp Gateway**](https://github.com/fahmyid/fahra-gateway-wa) | Penghubung WhatsApp ke AI agent OpenClaw, dengan antrean pesan dan dashboard admin | TypeScript, Next.js, PostgreSQL |
 | [**Affiliate Rotator**](https://github.com/fahmyid/fahra-aff-rotator) | Pembuat custom link Shopee Affiliate multi-akun, bisa dipanggil AI agent lewat MCP | Python, SQLite, MCP |
 | [**Kantor Virtual**](https://github.com/fahmyid/kantor-virtual-fahmyid) | Dashboard 3D isometrik untuk memantau status bot dan AI agent | JavaScript, Python |
 
